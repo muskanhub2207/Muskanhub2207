@@ -1,4 +1,6 @@
 ## Hi there 👋
+This is my First Git Repository
+Author-Muskan Singh
 
 <!--
 **muskanhub2207/Muskanhub2207** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
